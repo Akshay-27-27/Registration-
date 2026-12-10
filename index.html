@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Registration | Student Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark">OR</span><span>Online Registration</span></div>
+    <span class="header-note">Student Application Portal</span>
+  </header>
+
+  <main class="page-wrap">
+    <section class="intro">
+      <p class="eyebrow">APPLICATION FORM</p>
+      <h1>Start your application</h1>
+      <p>Enter your details below. After submitting, your application summary will be displayed.</p>
+    </section>
+
+    <form id="registrationForm" action="submit.php" method="POST">
+      <section class="form-card">
+        <div class="section-heading"><span>01</span><div><h2>Personal information</h2><p>Tell us about yourself.</p></div></div>
+        <div class="form-grid">
+          <label>Full name <em>*</em><input type="text" name="full_name" placeholder="Enter your full name" required maxlength="80"></label>
+          <label>Date of birth <em>*</em><input type="date" name="dob" required></label>
+          <label>Email address <em>*</em><input type="email" name="email" placeholder="name@example.com" required maxlength="100"></label>
+          <label>Mobile number <em>*</em><input type="tel" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required></label>
+          <label>Gender <em>*</em>
+            <select name="gender" required><option value="">Select gender</option><option>Female</option><option>Male</option><option>Prefer not to say</option></select>
+          </label>
+          <label>Nationality<input type="text" name="nationality" value="Indian" maxlength="50"></label>
+          <label class="full">Address <em>*</em><textarea name="address" rows="3" placeholder="House number, street, city, state and PIN code" required maxlength="300"></textarea></label>
+        </div>
+      </section>
+
+      <section class="form-card">
+        <div class="section-heading"><span>02</span><div><h2>Academic information</h2><p>Share your education and course preference.</p></div></div>
+        <div class="form-grid">
+          <label>Qualification <em>*</em>
+            <select name="qualification" required><option value="">Select qualification</option><option>PUC / 12th Standard</option><option>Diploma</option><option>Undergraduate</option><option>Postgraduate</option><option>Other</option></select>
+          </label>
+          <label>Institution name <em>*</em><input type="text" name="institution" placeholder="School / college name" required maxlength="120"></label>
+          <label>Course applying for <em>*</em>
+            <select name="course" required><option value="">Choose a course</option><option>Bachelor of Computer Applications</option><option>Bachelor of Engineering</option><option>Bachelor of Commerce</option><option>Bachelor of Science</option><option>Master's Degree</option><option>Other</option></select>
+          </label>
+          <label>Year of admission <em>*</em><select name="admission_year" required><option value="">Select year</option><option>2026</option><option>2027</option><option>2028</option></select></label>
+        </div>
+      </section>
+
+      <div class="form-footer">
+        <p><span class="required">*</span> Required fields</p>
+        <button type="submit" class="submit-btn">Submit application <span>→</span></button>
+      </div>
+      <p id="formMessage" class="form-message" role="status"></p>
+    </form>
+    <footer>© 2026 Online Registration Portal · Academic project</footer>
+  </main>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
